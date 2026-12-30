@@ -1,0 +1,15 @@
+# Runtime / personal settings & cache
+config.json
+emote_cache/
+
+# Build & Python artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+
+# Unrelated / local workspace files
+capture-overlay/
+onecomme-template/
+.claude/
+IMPLEMENTATION_PLAN.md
